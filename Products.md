@@ -15,3 +15,5 @@ TODO: downloadable products will be available in a future version of Moxycart.
 ## Subscription Products (Membership)
 
 You can sell a subscription product if you are selling content on your site, specifically you are granting access to areas of your site through a login portal.  
+
+TODO: downloadable products will be available in a future version of Moxycart.
