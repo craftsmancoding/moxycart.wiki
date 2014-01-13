@@ -1,4 +1,6 @@
-Standard Form:
+See https://wiki.foxycart.com/v/1.1/products[https://wiki.foxycart.com/v/1.1/products]
+
+== Standard Form ==
 
 ----
 <form action="https://[[++moxycart.domain]]/cart" method="post" accept-charset="utf-8">
@@ -15,6 +17,8 @@ Standard Form:
     
 </form>
 ----
+
+== Multiple Products ==
 
 Adding 2 products at once relies on pre-pending "2:" to the fields' name attributes:
 
@@ -39,6 +43,8 @@ Adding 2 products at once relies on pre-pending "2:" to the fields' name attribu
 </form>
 ----
 
+== Bundles ==
+
 In Moxycart, you can bundle products together using the admin interface, so you can add a Snippet to your form to add the necessary form elements automatically:
 
 ----
@@ -58,4 +64,3 @@ In Moxycart, you can bundle products together using the admin interface, so you 
     
 </form>
 ----
-
