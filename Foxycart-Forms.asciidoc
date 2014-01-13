@@ -16,9 +16,7 @@ Standard Form:
 </form>
 ----
 
-Adding 2 products at once:
-
-Standard Form:
+Adding 2 products at once relies on pre-pending "2:" to the fields' name attributes:
 
 ----
 <form action="https://[[++moxycart.domain]]/cart" method="post" accept-charset="utf-8">
