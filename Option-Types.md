@@ -1,6 +1,6 @@
 *Option Types* are lists like "size", "color", or "material" that define your product in greater detail.
 
-[Option Terms] are items in the list.
+[[Option Terms]] are items in the list.
 
 
 Q: What's the difference between Option Types and Custom Fields?  
