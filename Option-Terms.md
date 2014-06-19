@@ -1,3 +1,3 @@
-Option Terms are items in a list.  Each [Option Type](Option Types) can define multiple terms in the list.
+Option Terms are items in a list.  Each [Option](Options) can define multiple terms in its list.
 
-For example a **color** Option Type might have Option Terms of "red", "blue", and "orange".
+For example, an Option named **color** might include terms for "red", "blue", and "orange".

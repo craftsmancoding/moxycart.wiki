@@ -1,4 +1,4 @@
-A Product Container is a special MODX folder.  Like all MODX pages, a Product Container has all the standard MODX fields (pagetitle, content, template, etc.) but a Product Container contains _products_, and not _pages_. (For example, you cannot move other MODX pages into a Product Container).
+A Product Container is a special MODX folder (technically it is a Custom Resource Class, which is a fancy way of saying it is a special kind of MODX page).  Like all MODX pages, a Product Container has all the standard MODX fields (pagetitle, content, template, etc.) but a Product Container contains _products_, and not _pages_. For example, you cannot move other MODX pages into a Product Container.
 
 # Creating a Product Container
 
@@ -13,7 +13,6 @@ A Product Container has two custom tabs that deal with their special role: Produ
 The Products Tab is designed to display a list of products that are in this container -- this is similar to other MODX packages (such as Articles).  When you first create a Product Container, the Products Tab contains only a welcome message: this is intentional.  You need to create your Product Container page first before you can add products to it!  Save your page like any other MODX page and the screen will refresh to reveal some additional functionality on the Products Tab
 
 * **Add Product** : This is how you create a new product inside the current container.
-* **Manage Inventory** : Use this button to manage your product quantities. 
 * **Sort** : Use this button to manually drag your products into a custom sort order.  You can always display your products in a sorted order (e.g. sorted alphabetically by name), but this button will let you specify an arbitrary sorting order.
 
 ## Store Settings Tab
