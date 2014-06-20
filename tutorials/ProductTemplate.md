@@ -38,5 +38,9 @@ Your products are formatted with a template like any regular MODX page, but the 
 
 In addition to the regular placeholders, a product may have additional placeholders depending on how you have defined it.
 
-* *Custom Fields* : any custom fields that you have added to your product will have a placeholder available corresponding to the field slug.
-* *Options* : any options that you have added to your product will have a placeholder available corresponding to the option slug, e.g. `[[+size]]`
+* **Custom Fields** : any custom fields that you have added to your product will have a placeholder available corresponding to the field slug.
+* **Options** : any options that you have added to your product will have a placeholder available corresponding to the option slug, e.g. `[[+size]]`
+
+-------------
+
+# Sample Templates
