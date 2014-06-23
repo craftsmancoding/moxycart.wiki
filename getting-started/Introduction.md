@@ -38,4 +38,3 @@ WARNING: If you are migrating an existing Foxycart store to use Moxycart, you MU
 You can interface with Moxycart via its custom manager pages (CMPs).  Take a look at the "Componets" menu in the MODX manager and look for the "Moxycart" page.
 
 ![Components Menu](https://raw.githubusercontent.com/wiki/craftsmancoding/moxycart/images/components-menu.jpg "Components Menu")
-w38JypduHzJEyTUR4TykeXEdz5yGxGhTzjx2CAla1WItFtaDgyPlrntQjVrG
