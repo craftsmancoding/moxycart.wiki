@@ -18,7 +18,7 @@ This all assumes that we have submitted the package to the MODX library, and it'
 # Advanced Installation (Developers Only)
 
 
-Moxycart was built using [Repoman](https://github.com/craftsmancoding/repoman) to make it easier for others to contribute to the code.
+Moxycart was built using [Repoman](https://github.com/craftsmancoding/repoman).
 
 To install the package using Repoman:
 

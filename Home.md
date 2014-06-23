@@ -9,5 +9,6 @@ This package brings together the [MODX Revolution CMS](http://modx.com/) with [F
 ![Sample Product](https://raw.githubusercontent.com/wiki/craftsmancoding/moxycart/images/product.jpg "Sample Product")
 
 
-* [[Installation]]
+* [[Installation]] -- Get Moxycart installed on your MODX site
+
 
