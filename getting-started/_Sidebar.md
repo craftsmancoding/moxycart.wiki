@@ -2,7 +2,13 @@
 
 * [[Installation]]
 * [[Introduction]]
-* [[StoreSettings]] 
-* [[Products]]
+* [Store Settings](StoreSettings)
+* [Products](Adding Products)
+* [Custom Fields](CustomFields)
+* [Product Options](ProductOptions)
+* [Product Assets](Assets) - Images and More
+* [[Taxonomies]]
+* [[Reviews]]
 
+## [[Snippets]]
 ## [[Tutorials]]
