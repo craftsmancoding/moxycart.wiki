@@ -5,11 +5,11 @@ Let's take a quick tour around an existing Moxycart site so you know what you'll
 
 ## Stores
 
-The focus of your Moxycart store will be a "store", also known as a **product container**.
+The focus of your Moxycart site will be a "Product Container" (also known simply as a "store") and the products it contains.
 
 ![A Store](https://raw.githubusercontent.com/wiki/craftsmancoding/moxycart/images/store.jpg "A Store: a Product Container")
 
-Technically, this is a MODX "Custom Resource Class", which is just a fancy way of saying it's a special kind of MODX page.  You can create them in the MODX page tree, and they will have a red shopping cart icon.
+A Moxycart "Product Container" is just a special kind of MODX page (technically, it's called a MODX "Custom Resource Class").  You can create them in the MODX page tree, and they will have a red shopping cart icon.
 
 A product container (i.e. a store) does not contain MODX pages: it contains **products**.  Every Moxycart site must have at least one product container! Click on a Store to view its contents.
 
@@ -25,13 +25,15 @@ Moxycart is also bundled with the [Taxonomies](https://github.com/craftsmancodin
 
 ## System Settings
 
-There are a handful of System Settings that control the behavior of Moxycart, but the two most important ones are
+There are a handful of System Settings that control the behavior of Moxycart, but the most important ones are these:
 
-
-* `moxycart.domain` : this must be fully-valid URL indicating your unique foxycart sub-domain, e.g. https://yoursubdomain.foxycart.com/.  In rare cases, you can customize this to use your own HTTPS site.  In most cases, this will be a subdomain of the foxycart.com domain.
+* `moxycart.domain` : this must be fully-valid URL indicating your unique foxycart sub-domain, e.g. https://yoursubdomain.foxycart.com/.  In rare cases, you can customize this to use your own HTTPS site.  In most cases, this will be a subdomain of the foxycart.com domain.  Make sure you include the fully qualified URL, including "https://" !
 * `moxycart.api_key` : this must begin with "m42Ccf"
+* `friendly_urls` : your MODX site *must* be configured to support friendly URLs for Moxycart to function properly.
 
 WARNING: If you are migrating an existing Foxycart store to use Moxycart, you MUST generate a new API key! The key **must** begin with "m42Ccf".  You cannot re-use an older pre-existing API key!
+
+
 
 ## Moxycart Menu
 

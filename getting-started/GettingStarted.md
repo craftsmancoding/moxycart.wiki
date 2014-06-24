@@ -8,7 +8,7 @@ A brief tour so you know what to expect.
 
 ## [[StoreSettings]] 
 
-Getting your store configured.
+Getting Foxycart and your first Product Container properly configured.
 
 ##[[Products]]
 

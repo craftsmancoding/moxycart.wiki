@@ -1,7 +1,7 @@
 ## Getting Started
 
 * [[Installation]]
-* [[Introduction]] 
+* [[Introduction]]
 * [[StoreSettings]] 
 * [[Products]]
 
