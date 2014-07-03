@@ -11,4 +11,5 @@
 * [[Reviews]]
 
 ## [[Snippets]]
+## [[Templates]]
 ## [[Tutorials]]
