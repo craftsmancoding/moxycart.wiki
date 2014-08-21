@@ -15,7 +15,9 @@ The Snippet will receive $scriptParameters corresponding to the relevant node of
 
 ## USAGE
 
-    [[!parseFoxycartDatafeed? &product_hooks=`updateInventory` &transaction_hooks=`userCreate`]]
+    [[!parseFoxycartDatafeed? 
+        &product_hooks=`updateInventory` 
+        &transaction_hooks=`userCreate`]]
 
 ## PARAMS
 
