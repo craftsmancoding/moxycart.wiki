@@ -1,6 +1,6 @@
 ## [Getting Started](GettingStarted)
-## [[Snippets]]
-## [[Templates]]
+## [Snippets](Snippets)
+## [Templates](Templates)
 ## Tutorials
 
 * [Setup](Setup)
