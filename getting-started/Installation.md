@@ -13,6 +13,13 @@ The easiest way to install Moxycart is via the MODX package manager.  Remember t
 
 This all assumes that we have submitted the package to the MODX library, and it's possible you're reading this before we have officially released Moxycart.  If you find yourself unable to live without Moxycart, or if you require the very latest and greatest bleeding-edge version of the package, then take a look at the Advance Installation section below.
 
+## Dependencies
+
+Moxycart requires that you install the following packages:
+
+* [Asset Manager](https://github.com/craftsmancoding/assetmanager)
+* [Taxonomies](https://github.com/craftsmancoding/taxonomies)
+
 -------------------------
 
 # Advanced Installation (Developers Only)
@@ -37,3 +44,5 @@ To install the package using Repoman:
     php path/to/repoman/repoman install path/to/moxycart/
 
 This will create the necessary objects and custom tables.
+
+Follow similar steps to install both the Asset Manager and Taxonomies (and Repoman).
