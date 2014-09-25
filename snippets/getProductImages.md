@@ -7,7 +7,8 @@ Returns a list of product_images.
 
 e.g. to format the large image: 
 
-    <img src="[[+Asset.url]]" width="[[+Asset.width]]" height="[[+Asset.height]]" alt="[[+Asset.alt]]" />
+    <img src="[[+Asset.url]]" width="[[+Asset.width]]" 
+          height="[[+Asset.height]]" alt="[[+Asset.alt]]" />
 
 Thumbnail:
 
