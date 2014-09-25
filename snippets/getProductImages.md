@@ -18,7 +18,9 @@ If needed, include the System Settings (double ++) :
     [[++moxycart.thumbnail_width]]
     [[++moxycart.thumbnail_height]]
 
-e.g. <img src="[[+Asset.thumbnail_url]]" width="[[++moxycart.thumbnail_width]]" height="[[++moxycart.thumbnail_width]]" alt="[[+Asset.alt]]"/>
+e.g. 
+    <img src="[[+Asset.thumbnail_url]]" width="[[++moxycart.thumbnail_width]]" 
+        height="[[++moxycart.thumbnail_width]]" alt="[[+Asset.alt]]"/>
 
 ## Parameters
 
