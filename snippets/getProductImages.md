@@ -1,7 +1,7 @@
 # getProductImages
 
 
-Returns a list of product_images.
+Returns a list of images associated with the given product (defaults to the current product).
 
 ## Available Placeholders in innerTpl
 
