@@ -14,6 +14,13 @@ Each term can modify the price, weight, code, or category of a product in the fo
 
 Modifiers can apply globally across your entire site, or they can be set at the product level.
 
+### Global Modifiers
+
+Global option modifiers are useful when your modification needs are simple, e.g. *X-Large* product costs an additional $5 across the board, or any "VIP" tickets get tracked under the "Specialty" category.
+
+To set a global modifier, edit an Option Term under the global options page: **Extras --> Moxycart --> Product Options**.  Choose an option and click "Manage Terms".  and set the modifier you want.
+
+
 ## More info
 
 For more information, see Product option modifiers: https://wiki.foxycart.com/v/0.7.0/cheat_sheet
