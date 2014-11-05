@@ -20,6 +20,17 @@ Global option modifiers are useful when your modification needs are simple, e.g.
 
 To set a global modifier, edit an Option Term under the global options page: **Extras --> Moxycart --> Product Options**.  Choose an option and click "Manage Terms".  and set the modifier you want.
 
+### Per Product Modifiers
+
+You can apply a modifier to a specific product by editing the product and heading to its "Options" tab.  Check which options you want to be selectable and define your modifiers there.
+
+#### Behaviors
+
+* **All Terms** : this behavior will cause the product to defer to the global terms for this option.
+* **Omit Selected Terms** : select terms to OMIT from the global list of terms.
+* **Specify Terms** : cherry-pick terms from the global option list.
+
+This setup gives you a lot of flexibility.  One of the cases to consider is how your options will change if and when you edit the global list.  Adding a new term will show up for products that have selected either the "All Terms" or "Omit Selected Terms" behaviors, but you will have to manually add the term if you use the "Specify Terms" option.
 
 ## More info
 
