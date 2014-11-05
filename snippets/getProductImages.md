@@ -3,7 +3,15 @@
 
 Returns a list of product_images.
 
-## Available Placeholders
+## Available Placeholders in innerTpl
+
+Placeholders in the `innerTpl` Chunk use the "Asset." prefix (due to the nature of the underlying query).
+
+* `[[+Asset.url]]`
+* `[[+Asset.width]]`
+* `[[+Asset.height]]`
+* `[[+Asset.alt]]`
+* `[[+Asset.thumbnail_url]]`
 
 e.g. to format the large image: 
 
@@ -24,19 +32,24 @@ e.g.
     <img src="[[+Asset.thumbnail_url]]" width="[[++moxycart.thumbnail_width]]" 
         height="[[++moxycart.thumbnail_width]]" alt="[[+Asset.alt]]"/>
 
+## Available Placeholders for outerTpl
+
+* `[[+content]]`
+
+The `outerTpl` wraps the cumulative output of the `innerTpl` instances.
+
 ## Parameters
 
 * @param integer $product_id of the product whose images you want. Defaults to the current product (if used in a product template)
 * @param string $content_ph custom content placeholder, default to content
-* @param string $outerTpl Format the Outer Wrapper of List (Optional)
-* @param string $innerTpl Format the Inner Item of List
+* @param string $outerTpl Format the Outer Wrapper of List (Optional, default: `<ul>[[+content]]</ul>`) 
+* @param string $innerTpl Format the Inner Item of List. Default: `<li><img src="[[+Asset.url]]" width="[[+Asset.width]]" height="[[+Asset.height]]" alt="[[+Asset.alt]]" /></li>`
 * @param boolean $is_active Get all active records only
 * @param int $limit Limit the records to be shown (if set to 0, all records will be pulled)
 * @param string $js_paths comma separated values for custom js plugins or script to add effect on images
 * @param string $css_paths comma separated values for custom css to format images
 
 ## Usage
-
 
 To get all Images on certain product
 
@@ -50,3 +63,4 @@ To get all Images on certain product
         &is_active=`1` 
         &limit=`0`]]
 
+WARNING: like other Snippets that attempt to support "formatting strings" as in-line replacements for Chunks, it is recommended that you use Chunk names because the in-line formatting strings sometimes do not parse correctly, especially when nested tags are used.
