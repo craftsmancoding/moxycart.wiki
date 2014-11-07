@@ -8,14 +8,14 @@ Remember that you must supply a FULL URL if you want to use images for your "sol
 
     [[addToCartButton? &submit=`[[++assets_url? &scheme=`full`]]images/purchase.png`]]
 
-* @param integer $product_id (defaults to current product)
-* @param string $submit text/image to show as the submit button. If an image, a full URL with http:// must be specified. (default: Add to Cart)
-* @param string $backorderSubmit text/image to show when you're in backorder territory: inventory qty is below zero, but within your backorder threshold. (defaults to the $submit argument)
-* @param string $soldout text/image to show when product purchase is not possible due to inventory tracking being disabled or the inventory qty is below the backorder max threshold. If an image, a full URL with http:// must be specified.  (default: Sold Out)
-* @param string $cssClassSoldout optional class for the soldout image
-* @param string $cssClassSubmit optional class for the submit
-* @param string $cssClassOptionLabel optional class for the label around the option label
-* @param string $cssClassOptionSelect optional class for the option selects 
-* @param string $tpl name of formatting chunk. (default: BuyButton)
-* @param integer log_level -- you can set the logging level in your snippet to (temporarily) override the system default.
+* **&product_id** integer (defaults to current product)
+* **&submit** string text/image to show as the submit button. _If an image, a full URL with http:// must be specified._ (default: Add to Cart)
+* **&backorderSubmit** string text/image to show when you're in backorder territory: inventory qty is below zero, but within your backorder threshold. _If an image, a full URL with http:// must be specified._ (defaults to the $submit argument)
+* **&soldout** string text/image to show when product purchase is not possible due to inventory tracking being disabled or the inventory qty is below the backorder max threshold. _If an image, a full URL with http:// must be specified._  (default: Sold Out)
+* **&cssClassSoldout** string optional class for the soldout image
+* **&cssClassSubmit** string optional class for the submit
+* **&cssClassOptionLabel** string optional class for the label around the option label
+* **&cssClassOptionSelect** string optional class for the option selects 
+* **&tpl** string name of formatting chunk. (default: BuyButton)
+* **&log_level** integer -- you can set the logging level in your snippet to (temporarily) override the system default.
  
