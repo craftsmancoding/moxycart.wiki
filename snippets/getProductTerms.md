@@ -4,10 +4,10 @@ Returns a list of product_terms, e.g. for a tag cloud or a category list
 
 ## Available Placeholders
 
-    id, product_id, term_id,term,properties
-    
-    use as [[+term]] on Template Parameters
-    
+* `[[+product_id]]`
+* `[[+term_id]]`
+* `[[+Term.pagetitle]]`
+* `[[+Term.... etc...]]` use the "Term." prefix to print out properties from the Term page.    
 ## Parameters
 
 * @param integer $product_id get records for this specific product (default: current product)
@@ -15,6 +15,7 @@ Returns a list of product_terms, e.g. for a tag cloud or a category list
 * @param string $outerTpl Format the Outer Wrapper of List (Optional)
 * @param string $innerTpl Format the Inner Item of List
 * @param int $limit Limit the result
+* **&debug** boolean, if set will return raw SQL query
 
 ## Usage
 
