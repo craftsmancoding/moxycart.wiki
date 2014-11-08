@@ -1,19 +1,5 @@
 # Snippets
 
-Moxycart ships with the following Snippets:
+Moxycart ships with a variety of Snippets that work together to make your site work. 
 
-* [[addToCartButton]]
-* [[getProductFields]]
-* [[getProductImages]]
-* [[getProductReviews]]
-* [[getProductReviewsRating]]
-* [[getProducts]]
-* [[getProductsByTerm]]
-* [[getProductTerms]]
-* [[getRelatedProducts]]
-* [[getTaxonomies]]
-* [[parseFoxycartDatafeed]]
-* [[secure]]
-* [[updateInventory]]
-* [[userCreate]]
-* [[writeReview]]
+Look at the list of them in the sidebar to the right.
