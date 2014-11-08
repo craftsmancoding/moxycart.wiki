@@ -11,7 +11,6 @@
 * [[getProductsByTerm]]
 * [[getProductTerms]]
 * [[getRelatedProducts]]
-* [[getTaxonomies]]
 * [[parseFoxycartDatafeed]]
 * [[secure]]
 * [[updateInventory]]
