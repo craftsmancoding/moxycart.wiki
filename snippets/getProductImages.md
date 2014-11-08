@@ -1,7 +1,18 @@
 # getProductImages
 
-
 Returns a list of images associated with the given product (defaults to the current product).
+
+## Parameters
+
+* @param integer $product_id of the product whose images you want. Defaults to the current product (if used in a product template)
+* @param string $content_ph custom content placeholder, default to content
+* @param string $outerTpl Format the Outer Wrapper of List (Optional, default: `<ul>[[+content]]</ul>`) 
+* @param string $innerTpl Format the Inner Item of List. Default: `<li><img src="[[+Asset.url]]" width="[[+Asset.width]]" height="[[+Asset.height]]" alt="[[+Asset.alt]]" /></li>`
+* @param boolean $is_active Get all active records only
+* @param int $limit Limit the records to be shown (if set to 0, all records will be pulled)
+* @param string $js_paths comma separated values for custom js plugins or script to add effect on images
+* @param string $css_paths comma separated values for custom css to format images
+* **&omit** mixed comma-separated list of asset ids (or an array). If present, omit these ids. 
 
 ## Available Placeholders in innerTpl
 
@@ -38,16 +49,6 @@ e.g.
 
 The `outerTpl` wraps the cumulative output of the `innerTpl` instances.
 
-## Parameters
-
-* @param integer $product_id of the product whose images you want. Defaults to the current product (if used in a product template)
-* @param string $content_ph custom content placeholder, default to content
-* @param string $outerTpl Format the Outer Wrapper of List (Optional, default: `<ul>[[+content]]</ul>`) 
-* @param string $innerTpl Format the Inner Item of List. Default: `<li><img src="[[+Asset.url]]" width="[[+Asset.width]]" height="[[+Asset.height]]" alt="[[+Asset.alt]]" /></li>`
-* @param boolean $is_active Get all active records only
-* @param int $limit Limit the records to be shown (if set to 0, all records will be pulled)
-* @param string $js_paths comma separated values for custom js plugins or script to add effect on images
-* @param string $css_paths comma separated values for custom css to format images
 
 ## Usage
 
