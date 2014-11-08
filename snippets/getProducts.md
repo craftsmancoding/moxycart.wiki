@@ -5,20 +5,20 @@ Returns a list of products.
 ## Available Placeholders
 
 * `[[+product_id]]`
-* `[[+alias`]]
-* `[[+content]]
-* `[[+name]]
-* `[[+sku]]
-* `[[+type]]
-* `[[+track_inventory]]
-* `[[+qty_inventory]]
-* `[[+qty_alert]]
-* `[[+price]]
-* `[[+category]]
-* `[[+uri]]
-* `[[+is_active]]
-* `[[+seq]]
-* `[[+calculated_price]]
+* `[[+alias]]`
+* `[[+content]]`
+* `[[+name]]`
+* `[[+sku]]`
+* `[[+type]]`
+* `[[+track_inventory]]`
+* `[[+qty_inventory]]`
+* `[[+qty_alert]]`
+* `[[+price]]`
+* `[[+category]]`
+* `[[+uri]]`
+* `[[+is_active]]`
+* `[[+seq]]`
+* `[[+calculated_price]]` -- this will intelligently show the sales price if/when the product is on sale.
 * ... any column from the products table...
 
 ## Parameters
