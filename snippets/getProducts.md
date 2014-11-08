@@ -23,13 +23,13 @@ Returns a list of products.
 
 ## Parameters
 
-* `&outerTpl` string Name of Chunk or Formatting String for the Outer Wrapper of List (Optional)
-* `&innerTpl` string Name of Chunk or Formatting String for the Inner Item of List
-* `&is_active` boolean Get all active records only
-* `&log_level` integer. 4 = debug. Defaults to system setting
-* `&log_target` mixed Defaults to system setting.
-* `&limit` int Limit the records to be shown (if set to 0, all records will be pulled)
-* `&firstClass` int set class name on the first item (Optional)
+* **&outerTpl** string Name of Chunk or Formatting String for the Outer Wrapper of List (Optional)
+* **&innerTpl** string Name of Chunk or Formatting String for the Inner Item of List
+* **&is_active** boolean Get all active records only
+* **&log_level** integer. 4 = debug. Defaults to system setting
+* **&log_target** mixed Defaults to system setting.
+* **&limit** int Limit the records to be shown (if set to 0, all records will be pulled)
+* **&firstClass** int set class name on the first item (Optional)
 
 ## Usage
 
