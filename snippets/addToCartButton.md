@@ -17,8 +17,7 @@ Remember that you must supply a FULL URL if you want to use images for your "sol
 * **&cssClassOptionLabel** string optional class for the label around the option label
 * **&cssClassOptionSelect** string optional class for the option selects 
 * **&tpl** string name of formatting chunk. (default: BuyButton)
-* **&selectBeforeTpl** formatting string used for opening `<select>`.  For speed, this uses `str_replace` and _not the MODX PARSER!_ Available placeholders are `[[+slug]]`, `[[+cssClassOptionLabel]]`, `[[+cssClassOptionSelect]]`.  Default: `<label for="[[+slug]]" class="[[+cssClassOptionLabel]]">[[+name]]</label><select id="[[+slug]]" name="[[+slug]]" onchange="javascript:onchange_price(this);" class="cart-default-select [[+cssClassOptionSelect]]">`
-* **&selectAfterTpl** formatting string used for closing </select>.  _NO PARSING! STRING ONLY!_ Default: `</select>`
+* **&selectBeforeTpl** formatting string used for opening `<select>`.  For speed, this uses `str_replace` and _not the MODX PARSER!_ Available placeholders are `[[+slug]]`, `[[+cssClassOptionLabel]]`, `[[+cssClassOptionSelect]]`.  Default: `<label for="[[+slug]]" class="[[+cssClassOptionLabel]]">[[+name]]</label><select id="[[+slug]]" name="[[+slug]]" onchange="javascript:onchange_price(this);" class="cart-default-select [[+cssClassOptionSelect]]">[[+opt.content]]</select>`
 * **&optionTpl** formatting string used for `<option>`.  For speed, this uses `str_replace` and _not the MODX PARSER!_  Available placeholders: `[[+slug]]`, `[[+modifiers]]`, `[[+name]]`. Default: `<option value="[[+slug]][[+modifiers]]">[[+name]]</option>`
 * **&log_level** integer -- you can set the logging level in your snippet to (temporarily) override the system default.
  
