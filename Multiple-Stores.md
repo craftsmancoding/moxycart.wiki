@@ -10,10 +10,10 @@ In order to set up different sites using Moxycart, we need to make use of MODX C
 
 The setting should have the following attributes:
 
-* Key: `moxycart.domain`
-* Name: `setting_moxycart.domain` 
-* Description: `setting_moxycart.domain_desc`
-* Field Type: TextField
-* Namespace: `moxycart`
-* Area Lexicon Entry: `moxycart:default`
-* Value: put your value here, e.g. `https://your-custom-store.foxycart.com`
+* **Key**: `moxycart.domain`
+* **Name**: `setting_moxycart.domain` 
+* **Description**: `setting_moxycart.domain_desc`
+* **Field Type**: TextField
+* **Namespace**: `moxycart`
+* **Area Lexicon Entry**: `moxycart:default`
+* **Value**: put your value here, e.g. `https://your-custom-store.foxycart.com`
