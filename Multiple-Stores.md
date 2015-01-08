@@ -4,9 +4,9 @@ In order to set up different sites using Moxycart, we need to make use of MODX C
 
 ## Set Up
 
-# Right-click the secondary context and choose "Edit Context"
-# Click on the "Context Settings" tab
-# Click on "Create New" to create a new setting specific to this context.
+1. Right-click the secondary context and choose "Edit Context"
+1. Click on the "Context Settings" tab
+1. Click on "Create New" to create a new setting specific to this context.
 
 The setting should have the following attributes:
 
